@@ -65,10 +65,7 @@
           "blocks": {}
         }
       },
-      "block_order": [
-        "text_tqQTNE",
-        "text_twGGkJ"
-      ],
+      "block_order": ["text_tqQTNE", "text_twGGkJ"],
       "name": "Collection heading",
       "settings": {
         "content_direction": "column",
@@ -97,6 +94,10 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
+    },
+    "call-to-action": {
+      "type": "call-to-action",
+      "settings": {}
     },
     "main": {
       "type": "main-collection",
@@ -227,8 +228,5 @@
       }
     }
   },
-  "order": [
-    "section",
-    "main"
-  ]
+  "order": ["section", "call-to-action", "main"]
 }
