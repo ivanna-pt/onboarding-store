@@ -8,7 +8,7 @@
       padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
     }
     @media screen and (min-width: 750px) {
-      .section-{{ section.id }}-padding {
+      .section-{{ section_id }}-padding {
         padding-top: {{ section.settings.padding_top }}px;
         padding-bottom: {{ section.settings.padding_bottom }}px;
       }
@@ -28,7 +28,9 @@
       {%- if section.settings.heading != blank -%}
         <h2>{{ section.settings.heading | escape }}</h2>
       {%- endif -%}
-      <p>The new {{ collection.title }} is out now!</p>
+      {% if collection %}
+        <p>{{ 'custom.call-to-action.subheading' | t: collection_title: collection.title }}</p>
+      {% endif %}
       {%- if section.settings.text != blank -%}
         <p>{{ section.settings.text | escape }}</p>
       {%- endif -%}

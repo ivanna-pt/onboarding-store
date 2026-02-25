@@ -357,5 +357,10 @@
       "default_title": "Default Title",
       "sticky_add_to_cart": "Quick add to cart bar"
     }
+  },
+  "custom": {
+    "call-to-action": {
+      "subheading": "The new {{ collection_title }} is out now!"
+    }
   }
 }
